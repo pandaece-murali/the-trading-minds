@@ -41,7 +41,7 @@ export default function Hero() {
                 <Calendar className="w-5 h-5 text-secondary-brand shrink-0 mt-0.5" />
                 <div>
                   <p className="text-slate-500 text-xs">Date:</p>
-                  <p className="font-semibold text-slate-900">1st, 2nd, 3rd Dec</p>
+                  <p className="font-semibold text-slate-900">{"10th, 11th, 12th Jan' 2027"}</p>
                 </div>
               </div>
 

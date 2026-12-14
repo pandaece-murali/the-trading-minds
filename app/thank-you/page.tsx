@@ -81,13 +81,6 @@ export default function ThankYouPage() {
                 Community
               </a>
               <a
-                href="#referral"
-                onClick={(e) => scrollToSection(e, "referral")}
-                className="hover:text-[#5D196C] transition-colors"
-              >
-                Referral Program
-              </a>
-              <a
                 href="#learn"
                 onClick={(e) => scrollToSection(e, "learn")}
                 className="hover:text-[#5D196C] transition-colors"
@@ -133,13 +126,6 @@ export default function ThankYouPage() {
               className="block py-2 px-3 rounded-lg text-slate-700 hover:bg-purple-50 hover:text-[#5D196C]"
             >
               Community
-            </a>
-            <a
-              href="#referral"
-              onClick={(e) => scrollToSection(e, "referral")}
-              className="block py-2 px-3 rounded-lg text-slate-700 hover:bg-purple-50 hover:text-[#5D196C]"
-            >
-              Referral Program
             </a>
             <a
               href="#learn"
@@ -243,7 +229,7 @@ export default function ThankYouPage() {
               {/* whatsapp link */}
               <div className="pt-8">
                 <a
-                  href="https://chat.whatsapp.com/FHrSw0N0cgABhCBhQr8yY4"
+                  href="https://chat.whatsapp.com/DL1h2npq3vv4M5CEBdka6A"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-base py-3.5 px-6 rounded-xl shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5"
@@ -300,38 +286,6 @@ export default function ThankYouPage() {
                   <ArrowRight className="w-4 h-4 ml-1" />
                 </a>
               </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Referral Program Section */}
-        <section id="referral" className="space-y-6 pt-2 scroll-mt-24">
-          <div className="text-center space-y-2 max-w-2xl mx-auto">
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-950">
-              Referral <span className="text-[#5D196C]">Program</span>
-            </h2>
-            <p className="text-slate-600 text-sm sm:text-base">
-              Invite friends to the webinar and earn exciting rewards as an Ambassador.
-            </p>
-          </div>
-
-          <div className="bg-white rounded-3xl p-6 sm:p-8 border border-purple-100 shadow-sm flex flex-col items-center justify-center space-y-6">
-            <div className="w-full flex justify-center">
-              <script src="https://app.chirpxp.com/embed.js" data-program="https://app.chirpxp.com/the_trading_minds/r/the_trading_minds_ambassador_program_h50j" data-mode="inline" data-look="card" data-heading="Refer &amp; Win specialised, limited-access rewards" data-subline="Join and introduce your friends and family to the market — learn together in Kannada." data-button="Join Referral Program" data-symbol="🎁" data-width="520" data-align="center" data-radius="12" data-shadow="1"></script>
-            </div>
-
-            {/* <div className="text-center pt-2 flex flex-col sm:flex-row items-center justify-center gap-3 w-full">
-              <a
-                href="https://app.chirpxp.com/the_trading_minds/r/the_trading_minds_ambassador_program_h50j"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#5D196C] hover:bg-[#4a1256] text-white font-bold text-base py-3.5 px-6 rounded-xl shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5"
-              >
-                <span>Join Referral Program</span>
-                <ArrowRight className="w-4 h-4 ml-1" />
-              </a>
-            </div> */}
-            <div className="text-center pt-1">
             </div>
           </div>
         </section>
@@ -549,20 +503,6 @@ export default function ThankYouPage() {
           </div>
         </section>
       </main>
-
-      <script
-        src="https://app.chirpxp.com/embed.js"
-        data-program="https://app.chirpxp.com/the_trading_minds/r/the_trading_minds_ambassador_program_h50j"
-        data-mode="widget"
-        data-look="card"
-        data-heading="Refer &amp; Win specialised, limited-access rewards"
-        data-subline="Join and introduce your friends and family to the market — learn together in Kannada."
-        data-button="Join Referral Program"
-        data-symbol="🎁"
-        data-spot="bottom-right"
-        data-x="20"
-        data-y="20"
-      ></script>
     </div>
   );
 }
