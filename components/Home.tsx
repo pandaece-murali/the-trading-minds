@@ -20,8 +20,8 @@ export default function HomePage() {
       <Navbar />
       <Hero />
       <TrustStrip />
-      <HostCredibility />
       <MediaCoverage />
+      <HostCredibility />
       <PressGallery />
       <WhyAttend />
       <LearnerTypes />
