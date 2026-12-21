@@ -59,7 +59,7 @@ export default function ThankYouPage() {
             {/* Logo */}
             <Link href="/" className="flex items-center gap-3 transition-opacity hover:opacity-90">
               <Image
-                src="/image.png"
+                src="/logo.jpg"
                 alt="The Trading Minds Logo"
                 width={48}
                 height={48}

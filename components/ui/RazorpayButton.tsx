@@ -6,7 +6,7 @@ interface RazorpayButtonProps {
 }
 
 export default function RazorpayButton({
-  text = "Book My Seat-Just ₹99",
+  text = "Register for the Webinar — ₹99",
   className = ""
 }: RazorpayButtonProps) {
   return (

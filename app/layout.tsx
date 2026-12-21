@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: "The Trading Minds",
   description: "The Trading Minds",
   icons: {
-    icon: "/image.png",
+    icon: "/logo.jpg",
   },
 };
 

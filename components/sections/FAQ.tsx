@@ -12,12 +12,12 @@ export default function FAQ() {
 
   const faqs = [
     {
-      q: "Masterclass ಯಾವ languageನಲ್ಲಿ conducted ಆಗುತ್ತದೆ?",
-      a: "Sessions simple, easy-to-follow Englishನಲ್ಲಿ ನಡೆಯುತ್ತವೆ ಮತ್ತು better relatabilityಗಾಗಿ Kannada explanations ಕೂಡ ಇರುತ್ತವೆ. No complex jargon."
+      q: "Webinar ಯಾವ language ನಲ್ಲಿ conducted ಆಗುತ್ತದೆ?",
+      a: "Sessions Kannada & English ನಲ್ಲಿ ನಡೆಯುತ್ತವೆ. Beginners ಗಾಗಿ simple, easy-to-follow language ಬಳಸಲಾಗುತ್ತದೆ. No complex jargon."
     },
     {
       q: "ಪ್ರತಿ session ಎಷ್ಟು long?",
-      a: "ಪ್ರತಿದಿನ ಸುಮಾರು 1 to 1.5 hours, live only. Recordings ನೀಡಲಾಗುವುದಿಲ್ಲ — ಎಲ್ಲಾ sessions live attend ಮಾಡಿ."
+      a: "ಪ್ರತಿದಿನ ಸುಮಾರು 1 to 1.5 hours (Day 3 ನಲ್ಲಿ 9:00 AM ಮತ್ತು 7:30 PM sessions). Recordings ನೀಡಲಾಗುವುದಿಲ್ಲ — ಎಲ್ಲಾ sessions attend ಮಾಡಿ."
     },
     {
       q: "ನಾನು ಹೇಗೆ join ಮಾಡುವುದು?",
@@ -25,15 +25,15 @@ export default function FAQ() {
     },
     {
       q: "ನಾನು ಒಂದು session miss ಮಾಡಿದರೆ?",
-      a: "ಇದು live-only program ಮತ್ತು recordings ಇರುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ full experienceಗಾಗಿ ಎಲ್ಲಾ sessions attend ಮಾಡುವಂತೆ plan ಮಾಡಿ."
+      a: "ಇದು live educational webinar ಮತ್ತು recordings ಇರುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ full experience ಗಾಗಿ ಎಲ್ಲಾ sessions attend ಮಾಡುವಂತೆ plan ಮಾಡಿ."
     },
     {
-      q: "ಇದು stock tips ಅಥವಾ signals serviceನಾ?",
-      a: "ಇಲ್ಲ. ಇದು purely educational program. ನಾವು buy/sell recommendations ಅಥವಾ trading signals ನೀಡುವುದಿಲ್ಲ. ನಿಮ್ಮ independent market understanding build ಮಾಡುವುದು ಇದರ goal."
+      q: "Is this a tips or signals service?",
+      a: "ಇಲ್ಲ. ಇದು educational webinar ಮಾತ್ರ. ನಾವು ಈ webinar ನಲ್ಲಿ stock tips, signals ಅಥವಾ personalised investment advice ನೀಡುವುದಿಲ್ಲ."
     },
     {
       q: "The Trading Minds SEBI-registered ಆಗಿದೆಯೇ?",
-      a: "ಹೌದು — SEBI-registered Research Analyst, Registration No. INH000023700, ಮತ್ತು investor educationಗಾಗಿ ಎಲ್ಲಾ sessions SEBI guidelines follow ಮಾಡುತ್ತವೆ."
+      a: "ಹೌದು — SEBI Registered Research Analyst, Reg. No. INH000023700 (BSE Enlistment No. 6804). SEBI registration ಎಂದರೆ SEBI ಅನುಮೋದನೆ ಅಥವಾ returns ನ guarantee ಅಲ್ಲ."
     },
     {
       q: "Refund policy ಏನು?",

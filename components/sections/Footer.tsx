@@ -8,6 +8,8 @@ export default function Footer() {
         
         <p>The Trading Minds Pvt. Ltd. Portfolio Management Services (PMS), fund management, ಅಥವಾ profit-sharing schemes offer ಮಾಡುವುದಿಲ್ಲ ಮತ್ತು fixed ಅಥವಾ assured returns guarantee ಮಾಡುವುದಿಲ್ಲ. Past performance future results ಅನ್ನು indicate ಮಾಡುವುದಿಲ್ಲ.</p>
         
+        <p><strong>Disclaimer:</strong> Educational purposes ಮಾತ್ರ. Securities market investments market risks ಗೆ subject. Returns ನ guarantee ಇಲ್ಲ. Past performance future results ನ indication ಅಲ್ಲ.</p>
+        
         <p>ಈ website use ಮಾಡುವ ಮೂಲಕ, ನಮ್ಮ Terms & Conditions, Privacy Policy ಮತ್ತು Risk Disclosure documentsಗೆ ನೀವು agree ಮಾಡುತ್ತೀರಿ.</p>
         
         <p>ಈ site Meta™ Inc.ನ part ಅಲ್ಲ ಮತ್ತು Meta™ Inc. ಇದನ್ನು endorse ಮಾಡಿಲ್ಲ.</p>

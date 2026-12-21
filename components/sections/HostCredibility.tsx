@@ -13,8 +13,8 @@ export default function HostCredibility() {
             <div className="inline-flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-4 py-2 mb-6 w-fit backdrop-blur-sm">
               <Users className="w-5 h-5 text-amber-500" />
               <div className="flex flex-col">
-                <span className="text-amber-500 font-bold text-sm leading-tight">50,000+</span>
-                <span className="text-slate-300 text-xs leading-tight">Kannada Traders Trust Us</span>
+                <span className="text-amber-500 font-bold text-sm leading-tight">SEBI Registered</span>
+                <span className="text-slate-300 text-xs leading-tight">Reg. No. INH000023700</span>
               </div>
             </div>
 
@@ -39,7 +39,7 @@ export default function HostCredibility() {
                   <h3 className="text-white font-bold text-xl">Pavan Joshi</h3>
                   <p className="text-amber-500 text-sm font-medium mb-3">Founder</p>
                   <p className="text-slate-400 text-xs leading-relaxed mb-5">
-                    &quot;Helping Kannada traders build consistent wealth through practical education.&quot;
+                    &quot;Technical analysis ಮತ್ತು risk management ಅನ್ನು Kannada ದಲ್ಲಿ simple ಆಗಿ ವಿವರಿಸುವುದು ನಮ್ಮ ಉದ್ದೇಶ.&quot;
                   </p>
                   <div className="flex items-center justify-between mt-auto">
                     <div className="flex gap-2">
@@ -75,7 +75,7 @@ export default function HostCredibility() {
                   <h3 className="text-white font-bold text-xl">Dr. Vinay Kumar Shetty</h3>
                   <p className="text-amber-500 text-sm font-medium mb-3">Founder</p>
                   <p className="text-slate-400 text-xs leading-relaxed mb-5">
-                    &quot;Simplifying the stock market for every Kannada trader.&quot;
+                    &quot;Stock market fundamentals ಮತ್ತು trading psychology ಅನ್ನು Kannada ದಲ್ಲಿ simple ಆಗಿ ವಿವರಿಸುವುದು.&quot;
                   </p>
                   <div className="flex items-center justify-between mt-auto">
                     <div className="flex gap-2">
@@ -103,25 +103,25 @@ export default function HostCredibility() {
           {/* Eyebrow */}
           <div className="flex items-center gap-2 mb-4">
             <div className="w-8 h-[2px] bg-amber-500"></div>
-            <span className="text-slate-500 text-sm font-bold tracking-wider uppercase">Meet Our Educators</span>
+            <span className="text-slate-500 text-sm font-bold tracking-wider uppercase">Meet the Educators</span>
           </div>
 
           <h2 className="text-3xl lg:text-4xl font-extrabold text-slate-900 leading-tight mb-4">
-            50,000+ Kannada Traders&apos; Journey ಹಿಂದೆ ಇರುವ Educators ಅನ್ನು <span className="text-amber-500">Meet ಮಾಡಿ</span>
+            The Trading Minds ಸಂಸ್ಥಾಪಕರನ್ನು <span className="text-amber-500">Meet ಮಾಡಿ</span>
           </h2>
 
           <div className="flex flex-col gap-3 text-slate-600 text-sm sm:text-base mb-8 leading-relaxed">
             <p>
-              <strong className="text-slate-900">Pavan Joshi &amp; Vinay Shetty — Founders, The Trading Minds</strong>
+              <strong className="text-slate-900">Pavan Joshi ಮತ್ತು Dr. Vinay Kumar Shetty — The Trading Minds ಸಂಸ್ಥಾಪಕರು.</strong>
             </p>
             <p>
-              SEBI-registered Research Analyst entity (Reg. No. INH000023700), ಒಂದು mission ಮೇಲೆ built ಆಗಿದೆ: trading education ಅನ್ನು Kannada ದಲ್ಲಿ genuinely accessible ಮಾಡುವುದು.
+              SEBI Registered Research Analyst (Reg. No. INH000023700) | BSE Enlistment No. 6804.
             </p>
             <p>
-              Equities, commodities ಮತ್ತು derivatives ಕ್ಷೇತ್ರಗಳಲ್ಲಿ combined 30+ years experience ಹೊಂದಿರುವ Pavan ಮತ್ತು Vinay, technical analysis, trading psychology ಮತ್ತು market fundamentals ಅನ್ನು ಯಾರೂ follow ಮಾಡಬಹುದಾದ lessons ಆಗಿ explain ಮಾಡುತ್ತಾರೆ — finance degree ಅಗತ್ಯವಿಲ್ಲ.
+              Technical analysis, risk management ಮತ್ತು trading psychology ಅನ್ನು Kannada ದಲ್ಲಿ simple ಆಗಿ ವಿವರಿಸುವುದು ಅವರ ಉದ್ದೇಶ.
             </p>
             <p>
-              ಅವರು ಈಗಾಗಲೇ ಸಾವಿರಾರು Kannada-speaking learnersಗೆ independent ಮತ್ತು confident market understanding ಪಡೆಯಲು guide ಮಾಡಿದ್ದಾರೆ. ಈಗ ನೀವು join ಮಾಡುವ ಅವಕಾಶ.
+              Beginners ಗಾಗಿ simple ಮತ್ತು practical stock market education — Kannada & English ನಲ್ಲಿ.
             </p>
           </div>
 

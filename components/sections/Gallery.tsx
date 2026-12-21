@@ -36,7 +36,7 @@ export default function Gallery() {
     <section className="py-12 px-4 bg-white overflow-hidden">
       <div className="max-w-6xl mx-auto text-center">
         <h3 className="text-3xl font-bold mb-4 text-primary-brand">Gallery — Inside The Trading Minds Experience</h3>
-        <p className="text-slate-600 mb-12">ನಮ್ಮ Live Sessionsನ ಒಂದು Glimpse. Packed live classesದಿಂದ real Q&A momentsವರೆಗೆ — ಸಾವಿರಾರು learners ಈಗಾಗಲೇ part ಆಗಿರುವ experience ನೋಡಿ.</p>
+        <p className="text-slate-600 mb-12">ನಮ್ಮ educational sessions ಮತ್ತು events ನ ಒಂದು glimpse — The Trading Minds community experience ನೋಡಿ.</p>
 
         <div className="flex flex-col">
           {categories.map((cat) => (
