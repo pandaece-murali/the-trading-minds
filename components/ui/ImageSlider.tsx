@@ -111,7 +111,9 @@ export default function ImageSlider({
           onTouchEnd={handleTouchEnd}
         >
           <div
-            className="flex transition-transform duration-500 ease-out will-change-transform"
+            className={`flex transition-transform duration-500 ease-out will-change-transform ${
+              images.length < itemsPerView ? "justify-center" : ""
+            }`}
             style={{ transform: `translateX(-${activeIndex * (100 / itemsPerView)}%)` }}
           >
             {images.map((imgSrc, i) => {

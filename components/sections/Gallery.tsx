@@ -25,9 +25,6 @@ export default function Gallery() {
       images: [
         "/event/DSC_0032.JPG",
         "/event/DSC_0149.JPG",
-        "/event/DSC_0541.JPG",
-        "/event/DSC_8211.JPG",
-        "/event/DSC_8803.JPG",
       ],
     },
   ];

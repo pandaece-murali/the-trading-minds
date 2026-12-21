@@ -34,7 +34,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex-shrink-0 transition-opacity hover:opacity-80 flex items-center gap-2">
             <Image
-              src="/logo.jpg"
+              src="/logo.png"
               alt="The Trading Minds Logo"
               width={48}
               height={48}
