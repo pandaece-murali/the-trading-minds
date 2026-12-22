@@ -2,13 +2,13 @@ export default function Footer() {
   return (
     <footer className="bg-slate-100 pt-12 pb-28 md:pb-32 px-4 text-xs text-slate-500 border-t border-slate-200">
       <div className="max-w-5xl mx-auto space-y-6">
+        <p><strong>Disclaimer:</strong> Educational purposes ಮಾತ್ರ. Securities market investments market risks ಗೆ subject. Returns ನ guarantee ಇಲ್ಲ. Past performance future results ನ indication ಅಲ್ಲ.</p>
+        
         <p>The Trading Minds Pvt. Ltd. SEBIಯಲ್ಲಿ Research Analyst ಆಗಿ Registration No. INH000023700 ಅಡಿಯಲ್ಲಿ registered ಆಗಿದೆ. BSE Ltd. Research Analyst Enlistment No. 6804.</p>
         
         <p>SEBI registration ಎಂದರೆ SEBI approval ಅಥವಾ services/returns guarantee ಎಂದಲ್ಲ. ಎಲ್ಲಾ research, analysis ಮತ್ತು content educational ಮತ್ತು informational purposesಗಾಗಿ ಮಾತ್ರ; ಇದನ್ನು investment advice ಅಥವಾ securities ಅನ್ನು buy, sell, ಅಥವಾ hold ಮಾಡಲು solicitation ಎಂದು ಪರಿಗಣಿಸಬಾರದು. Securities marketsನಲ್ಲಿ investments market risksಗೆ subject ಆಗಿರುತ್ತವೆ. Investing ಮಾಡುವ ಮೊದಲು ಎಲ್ಲಾ related documents carefully ಓದಿ.</p>
         
         <p>The Trading Minds Pvt. Ltd. Portfolio Management Services (PMS), fund management, ಅಥವಾ profit-sharing schemes offer ಮಾಡುವುದಿಲ್ಲ ಮತ್ತು fixed ಅಥವಾ assured returns guarantee ಮಾಡುವುದಿಲ್ಲ. Past performance future results ಅನ್ನು indicate ಮಾಡುವುದಿಲ್ಲ.</p>
-        
-        <p><strong>Disclaimer:</strong> Educational purposes ಮಾತ್ರ. Securities market investments market risks ಗೆ subject. Returns ನ guarantee ಇಲ್ಲ. Past performance future results ನ indication ಅಲ್ಲ.</p>
         
         <p>ಈ website use ಮಾಡುವ ಮೂಲಕ, ನಮ್ಮ Terms & Conditions, Privacy Policy ಮತ್ತು Risk Disclosure documentsಗೆ ನೀವು agree ಮಾಡುತ್ತೀರಿ.</p>
         

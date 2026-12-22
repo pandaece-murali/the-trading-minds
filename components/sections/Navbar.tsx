@@ -12,7 +12,6 @@ export default function Navbar() {
   const links = [
     { label: "Why Attend", href: "#why-attend" },
     { label: "Curriculum", href: "#curriculum" },
-    { label: "Testimonials", href: "#testimonials" },
     { label: "FAQ", href: "#faq" },
   ];
 

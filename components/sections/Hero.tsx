@@ -1,6 +1,5 @@
 import { Calendar, Clock, Video, BookOpen } from "lucide-react";
 import RazorpayButton from "../ui/RazorpayButton";
-import HeroVideo from "../ui/HeroVideo";
 
 export default function Hero() {
   return (
@@ -21,14 +20,9 @@ export default function Hero() {
       </div>
 
       {/* 2-Column Hero */}
-      <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-8 items-center">
-
-        {/* Left Video Element */}
-        <HeroVideo />
-
-        {/* Right Details */}
+      <div className="max-w-2xl mx-auto">
         <div className="flex flex-col justify-center">
-          <h3 className="text-center md:text-left text-lg font-semibold mb-6 text-primary-brand">
+          <h3 className="text-center text-2xl md:text-3xl font-bold tracking-tight leading-snug mb-8 text-primary-brand">
             Learn stock market basics through <span className="text-secondary-brand">simple education.</span>
           </h3>
 
